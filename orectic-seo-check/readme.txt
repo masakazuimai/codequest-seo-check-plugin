@@ -8,7 +8,7 @@ Stable tag: 1.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-One-click SEO audit inside the WordPress admin. Scores a page out of 100 across Structured Data (JSON-LD), Basic SEO, Content and Technical SEO, powered by Direbase.
+One-click SEO audit in the WordPress admin. Scores a page out of 100 across structured data, basic SEO, content and technical SEO.
 
 == Description ==
 
