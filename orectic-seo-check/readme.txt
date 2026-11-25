@@ -2,7 +2,7 @@
 Contributors: masakazuimai
 Tags: seo, seo check, seo score, structured data, site audit
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.3.3
 License: GPLv2 or later
