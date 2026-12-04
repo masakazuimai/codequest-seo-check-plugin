@@ -79,6 +79,7 @@ class CQSEO_Admin {
             'i18n'      => array(
                 'checking'       => __( 'Checking...', 'orectic-seo-check' ),
                 'error'          => __( 'Error', 'orectic-seo-check' ),
+                'viewPricing'    => __( 'View pricing plans →', 'orectic-seo-check' ),
                 'runCheck'       => __( 'Run Check', 'orectic-seo-check' ),
                 'score'          => __( 'Score', 'orectic-seo-check' ),
                 'structuredData' => __( 'Structured Data', 'orectic-seo-check' ),

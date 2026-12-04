@@ -4,7 +4,7 @@ Tags: seo, seo check, seo score, structured data, site audit
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,7 +28,7 @@ ORECTIC SEO CHECK lets you diagnose your site's SEO with one click, right from t
 This plugin sends data to the Direbase API (seo.codequest.work, formerly CodeQuest.work SEO) to perform SEO diagnosis.
 
 * **Endpoint**: https://codequest-seo-api.misty-night-a30e.workers.dev
-* **Data sent**: Only the URL being diagnosed
+* **Data sent**: The URL being diagnosed, and the language of your WordPress site (ja or en) so that messages are returned in that language
 * **When**: Only when the user clicks the "Run Check" button or the "Verify" button on the Settings page
 * **Additional endpoint**: When verifying an API key, the key is sent to the same service (/user/profile) to validate the key and retrieve plan information
 * **Privacy Policy**: https://seo.codequest.work/privacy
@@ -65,7 +65,7 @@ No, you can run up to 3 free checks without an API key. Register for a free acco
 
 = What data is sent externally? =
 
-Only the URL being diagnosed is sent to the Direbase API. No WordPress login credentials or site content is transmitted.
+Only the URL being diagnosed and the language of your WordPress site (ja or en) are sent to the Direbase API. No WordPress login credentials or site content is transmitted.
 
 = How long does a diagnosis take? =
 
@@ -78,6 +78,11 @@ Typically 10-30 seconds. Depending on the target site's response time, it may ta
 3. Detailed check items list
 
 == Changelog ==
+
+= 1.5.0 =
+* Added: When the monthly check limit is reached, a "View pricing plans" link is shown under the error message
+* Changed: The diagnosis request now includes the site language (ja or en), so error messages from the API follow your WordPress language
+* Security: uninstall.php now also exits when it is loaded outside WordPress
 
 = 1.4.0 =
 * Added: "Use from AI (MCP)" section on the Settings page, with copyable connection settings for Claude Code, Cursor and other MCP-compatible AI tools. The API key is masked on screen and only inserted when you copy

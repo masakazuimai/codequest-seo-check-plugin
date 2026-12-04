@@ -262,6 +262,7 @@
     $btn.prop('disabled', true).text(cqseoData.i18n.checking);
     $loading.show();
     $error.hide();
+    $error.children('.cqseo-error-pricing').remove();
     $results.hide();
 
     $.ajax({
@@ -281,7 +282,7 @@
             response.data && response.data.message
               ? response.data.message
               : cqseoData.i18n.error;
-          showError(msg);
+          showError(msg, response.data && response.data.upgrade_url);
         }
       },
       error: function (xhr, status) {
@@ -335,8 +336,22 @@
   /**
    * エラーを表示
    */
-  function showError(message) {
-    $('#cqseo-error').find('p').text(message).end().show();
+  function showError(message, upgradeUrl) {
+    var $error = $('#cqseo-error');
+    $error.children('.cqseo-error-pricing').remove();
+    $error.children('p').text(message);
+
+    if (upgradeUrl) {
+      $('<p>').addClass('cqseo-error-pricing').append(
+        $('<a>').attr({
+          href: upgradeUrl,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+        }).text(cqseoData.i18n.viewPricing)
+      ).appendTo($error);
+    }
+
+    $error.show();
   }
 
   // イベントバインド

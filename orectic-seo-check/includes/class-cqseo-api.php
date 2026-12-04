@@ -157,7 +157,7 @@ class CQSEO_API {
             CQSEO_API_BASE . '/check',
             array(
                 'headers' => $headers,
-                'body'    => wp_json_encode( array( 'url' => $url ) ),
+                'body'    => wp_json_encode( array( 'url' => $url, 'locale' => $locale ) ),
                 'timeout' => 60,
             )
         );
@@ -176,6 +176,15 @@ class CQSEO_API {
         if ( 200 !== $code ) {
             $api_msg = isset( $data['error'] ) ? $data['error'] : ( isset( $data['message'] ) ? $data['message'] : '' );
             $message = ! empty( $api_msg ) ? sanitize_text_field( $api_msg ) : __( 'An unknown error occurred.', 'orectic-seo-check' );
+            if ( 429 === $code ) {
+                $upgrade_url = isset( $data['upgradeUrl'] ) && is_string( $data['upgradeUrl'] ) ? esc_url_raw( $data['upgradeUrl'] ) : '';
+                $parts       = wp_parse_url( $upgrade_url );
+                if ( ! isset( $parts['scheme'], $parts['host'] ) || 'https' !== strtolower( $parts['scheme'] ) || 'seo.codequest.work' !== strtolower( $parts['host'] ) ) {
+                    $upgrade_url = 'https://seo.codequest.work/' . $locale . '/pricing';
+                }
+
+                return new WP_Error( 'cqseo_api_error', $message, array( 'status' => 429, 'upgrade_url' => $upgrade_url ) );
+            }
             return new WP_Error( 'cqseo_api_error', $message );
         }
 
