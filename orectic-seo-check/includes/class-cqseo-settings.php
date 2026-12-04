@@ -177,7 +177,7 @@ class CQSEO_Settings {
         ?>
         <div class="cqseo-mcp">
             <h2><?php echo esc_html__( 'Use from AI (MCP)', 'orectic-seo-check' ); ?></h2>
-            <p><?php echo esc_html__( 'Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Claude Desktop, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code.', 'orectic-seo-check' ); ?></p>
+            <p><?php echo esc_html__( 'Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Codex, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code.', 'orectic-seo-check' ); ?></p>
             <p><?php echo esc_html__( 'Checks from AI use the same monthly quota as this plugin\'s checks with this API key (Free plan: 3 per month). Getting fix code does not use a check.', 'orectic-seo-check' ); ?></p>
             <p><?php echo esc_html__( 'Do not paste your API key into AI chats or commit it to a repository.', 'orectic-seo-check' ); ?></p>
             <?php if ( '' === $api_key ) : ?>
@@ -198,19 +198,13 @@ class CQSEO_Settings {
         }
 
         $tabs = array(
-            'claude-code'    => __( 'Claude Code', 'orectic-seo-check' ),
-            'cursor'         => __( 'Cursor', 'orectic-seo-check' ),
-            'claude-desktop' => __( 'Claude Desktop', 'orectic-seo-check' ),
-            'other'          => __( 'Other', 'orectic-seo-check' ),
+            'claude-code' => __( 'Claude Code', 'orectic-seo-check' ),
+            'cursor'      => __( 'Cursor', 'orectic-seo-check' ),
+            'other'       => __( 'Other', 'orectic-seo-check' ),
         );
         $cursor_config = array(
             'url'     => CQSEO_MCP_URL,
             'headers' => array( 'X-API-Key' => '__CQSEO_KEY__' ),
-        );
-        $desktop_config = array(
-            'command' => 'npx',
-            'args'    => array( '-y', 'mcp-remote', CQSEO_MCP_URL, '--header', 'X-API-Key:${DIREBASE_API_KEY}' ),
-            'env'     => array( 'DIREBASE_API_KEY' => '__CQSEO_KEY__' ),
         );
         $other_values = array(
             /* translators: %s: Direbase MCP server URL */
@@ -240,10 +234,6 @@ class CQSEO_Settings {
         <div role="tabpanel" id="cqseo-mcp-panel-cursor" aria-labelledby="cqseo-mcp-tab-cursor" tabindex="0" hidden>
             <p><?php echo esc_html__( 'Add this to ~/.cursor/mcp.json (or the MCP settings of another AI that uses the same format).', 'orectic-seo-check' ); ?></p>
             <?php $this->render_mcp_code( $this->format_mcp_config( $cursor_config ), $masked_key ); ?>
-        </div>
-        <div role="tabpanel" id="cqseo-mcp-panel-claude-desktop" aria-labelledby="cqseo-mcp-tab-claude-desktop" tabindex="0" hidden>
-            <p><?php echo esc_html__( 'Add this to claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/, Windows: %APPDATA%\\Claude\\), then restart Claude Desktop. Requires Node.js (it uses the mcp-remote package).', 'orectic-seo-check' ); ?></p>
-            <?php $this->render_mcp_code( $this->format_mcp_config( $desktop_config ), $masked_key ); ?>
         </div>
         <div role="tabpanel" id="cqseo-mcp-panel-other" aria-labelledby="cqseo-mcp-tab-other" tabindex="0" hidden>
             <p><?php echo esc_html__( 'For other AI tools, use these values.', 'orectic-seo-check' ); ?></p>

@@ -293,7 +293,7 @@ msgid "Use from AI (MCP)"
 msgstr ""
 
 #: includes/class-cqseo-settings.php:180
-msgid "Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Claude Desktop, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code."
+msgid "Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Codex, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code."
 msgstr ""
 
 #: includes/class-cqseo-settings.php:181
@@ -322,10 +322,6 @@ msgstr ""
 
 #: includes/class-cqseo-settings.php:202
 msgid "Cursor"
-msgstr ""
-
-#: includes/class-cqseo-settings.php:203
-msgid "Claude Desktop"
 msgstr ""
 
 #: includes/class-cqseo-settings.php:204
@@ -366,10 +362,6 @@ msgstr ""
 
 #: includes/class-cqseo-settings.php:240
 msgid "Add this to ~/.cursor/mcp.json (or the MCP settings of another AI that uses the same format)."
-msgstr ""
-
-#: includes/class-cqseo-settings.php:244
-msgid "Add this to claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/, Windows: %APPDATA%\\Claude\\), then restart Claude Desktop. Requires Node.js (it uses the mcp-remote package)."
 msgstr ""
 
 #: includes/class-cqseo-settings.php:248

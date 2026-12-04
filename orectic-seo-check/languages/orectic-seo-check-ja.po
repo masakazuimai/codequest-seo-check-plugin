@@ -291,8 +291,8 @@ msgid "Use from AI (MCP)"
 msgstr "AI から使う (MCP)"
 
 #: includes/class-cqseo-settings.php:180
-msgid "Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Claude Desktop, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code."
-msgstr "Direbase を MCP に対応する AI (Claude Code、Cursor、Claude Desktop など) に接続できます。「この URL を Direbase で診断して」と頼むだけで、AI が診断結果と改善コードを受け取ります。"
+msgid "Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Codex, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code."
+msgstr "Direbase を MCP に対応する AI (Claude Code、Cursor、Codex など) に接続できます。「この URL を Direbase で診断して」と頼むだけで、AI が診断結果と改善コードを受け取ります。"
 
 #: includes/class-cqseo-settings.php:181
 msgid "Checks from AI use the same monthly quota as this plugin's checks with this API key (Free plan: 3 per month). Getting fix code does not use a check."
@@ -321,10 +321,6 @@ msgstr "Claude Code"
 #: includes/class-cqseo-settings.php:202
 msgid "Cursor"
 msgstr "Cursor"
-
-#: includes/class-cqseo-settings.php:203
-msgid "Claude Desktop"
-msgstr "Claude Desktop"
 
 #: includes/class-cqseo-settings.php:204
 msgid "Other"
@@ -365,10 +361,6 @@ msgstr "登録後に Claude Code を再起動してください。キーを再�
 #: includes/class-cqseo-settings.php:240
 msgid "Add this to ~/.cursor/mcp.json (or the MCP settings of another AI that uses the same format)."
 msgstr "~/.cursor/mcp.json (または同じ形式を使う別の AI の MCP 設定) に追加してください。"
-
-#: includes/class-cqseo-settings.php:244
-msgid "Add this to claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/, Windows: %APPDATA%\\Claude\\), then restart Claude Desktop. Requires Node.js (it uses the mcp-remote package)."
-msgstr "claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/、Windows: %APPDATA%\\Claude\\) に追加し、Claude Desktop を再起動してください。Node.js が必要です (mcp-remote パッケージを使います)。"
 
 #: includes/class-cqseo-settings.php:248
 msgid "For other AI tools, use these values."

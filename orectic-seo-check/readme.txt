@@ -4,7 +4,7 @@ Tags: seo, seo check, seo score, structured data, site audit
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.3
+Stable tag: 1.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,7 @@ ORECTIC SEO CHECK lets you diagnose your site's SEO with one click, right from t
 * **Detailed Check Items** - Individual diagnosis of title tags, meta descriptions, heading structure, OGP tags, and more
 * **Improvement Suggestions** - Actionable advice for each check item
 * **Bilingual Support** - Japanese/English based on your WordPress language setting
+* **Use from AI (MCP)** - The Settings page shows ready-to-copy settings to connect Direbase to Claude Code, Cursor and other MCP-compatible AI tools with your API key
 
 = External Service Connection =
 
@@ -77,6 +78,11 @@ Typically 10-30 seconds. Depending on the target site's response time, it may ta
 3. Detailed check items list
 
 == Changelog ==
+
+= 1.4.0 =
+* Added: "Use from AI (MCP)" section on the Settings page, with copyable connection settings for Claude Code, Cursor and other MCP-compatible AI tools. The API key is masked on screen and only inserted when you copy
+* Changed: Tested up to WordPress 7.2
+* Changed: Shortened the readme short description
 
 = 1.3.3 =
 * Changed: The readme now names Direbase as the service that performs the diagnosis, and adds FAQ entries about the 100-point score and structured data checks
