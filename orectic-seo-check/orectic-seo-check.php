@@ -22,6 +22,7 @@ define( 'CQSEO_VERSION', '1.3.3' );
 define( 'CQSEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CQSEO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CQSEO_API_BASE', 'https://codequest-seo-api.misty-night-a30e.workers.dev' );
+define( 'CQSEO_MCP_URL', CQSEO_API_BASE . '/mcp' );
 define( 'CQSEO_FREE_LIMIT', 3 );
 define( 'CQSEO_RATE_LIMIT_PER_MIN', 10 );
 

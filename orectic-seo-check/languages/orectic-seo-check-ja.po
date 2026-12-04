@@ -277,3 +277,103 @@ msgstr "API キーは %s で取得できます。"
 #: includes/class-cqseo-settings.php:140
 msgid "ORECTIC SEO CHECK Settings"
 msgstr "ORECTIC SEO CHECK 設定"
+
+#: includes/class-cqseo-settings.php:55
+msgid "Copied"
+msgstr "コピーしました"
+
+#: includes/class-cqseo-settings.php:56
+msgid "Copy failed. Select the text and copy it manually."
+msgstr "コピーできませんでした。テキストを選択して手動でコピーしてください。"
+
+#: includes/class-cqseo-settings.php:179 includes/class-cqseo-settings.php:226
+msgid "Use from AI (MCP)"
+msgstr "AI から使う (MCP)"
+
+#: includes/class-cqseo-settings.php:180
+msgid "Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Claude Desktop, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code."
+msgstr "Direbase を MCP に対応する AI (Claude Code、Cursor、Claude Desktop など) に接続できます。「この URL を Direbase で診断して」と頼むだけで、AI が診断結果と改善コードを受け取ります。"
+
+#: includes/class-cqseo-settings.php:181
+msgid "Checks from AI use the same monthly quota as this plugin's checks with this API key (Free plan: 3 per month). Getting fix code does not use a check."
+msgstr "AI からの診断は、この API キーでのプラグインの診断と同じ月の回数を使います (無料プラン: 月3回)。改善コードの取得では回数を使いません。"
+
+#: includes/class-cqseo-settings.php:182
+msgid "Do not paste your API key into AI chats or commit it to a repository."
+msgstr "API キーを AI のチャットに貼り付けたり、リポジトリにコミットしたりしないでください。"
+
+#: includes/class-cqseo-settings.php:184
+msgid "Save an API key above to show the connection settings. API keys are available on every plan, including Free."
+msgstr "上の欄で API キーを保存すると、接続設定が表示されます。API キーは無料プランを含むすべてのプランで発行できます。"
+
+#: includes/class-cqseo-settings.php:185
+msgid "Create a free account"
+msgstr "無料アカウントを作成"
+
+#: includes/class-cqseo-settings.php:189
+msgid "See the Direbase guide for details"
+msgstr "詳しくは Direbase ガイドをご覧ください"
+
+#: includes/class-cqseo-settings.php:201
+msgid "Claude Code"
+msgstr "Claude Code"
+
+#: includes/class-cqseo-settings.php:202
+msgid "Cursor"
+msgstr "Cursor"
+
+#: includes/class-cqseo-settings.php:203
+msgid "Claude Desktop"
+msgstr "Claude Desktop"
+
+#: includes/class-cqseo-settings.php:204
+msgid "Other"
+msgstr "その他"
+
+#: includes/class-cqseo-settings.php:216
+msgid "MCP server URL: %s"
+msgstr "MCP サーバー URL: %s"
+
+#: includes/class-cqseo-settings.php:217
+msgid "Transport: Streamable HTTP"
+msgstr "トランスポート: Streamable HTTP"
+
+#: includes/class-cqseo-settings.php:218
+msgid "Header: X-API-Key: <your API key>"
+msgstr "ヘッダー: X-API-Key: <自分の API キー>"
+
+#: includes/class-cqseo-settings.php:222
+msgid "Your API key:"
+msgstr "API キー:"
+
+#: includes/class-cqseo-settings.php:224
+msgid "Copy API key"
+msgstr "API キーをコピー"
+
+#: includes/class-cqseo-settings.php:233
+msgid "1. Save the key on your computer (Mac terminal). Run this command, then paste the key when asked (use “Copy API key” above). The key is not shown or kept in history."
+msgstr "1. キーをパソコンに保存します (Mac のターミナル)。このコマンドを実行し、入力を求められたら上の「API キーをコピー」でコピーしたキーを貼り付けてください。キーは画面に表示されず、履歴にも残りません。"
+
+#: includes/class-cqseo-settings.php:235
+msgid "2. Open a new terminal window and register Direbase once:"
+msgstr "2. 新しいターミナルウィンドウを開き、Direbase を1回だけ登録します。"
+
+#: includes/class-cqseo-settings.php:237
+msgid "Restart Claude Code after registering. If you reissue the key, run claude mcp remove direbase first, then repeat."
+msgstr "登録後に Claude Code を再起動してください。キーを再発行した場合は、先に claude mcp remove direbase を実行し、手順を繰り返してください。"
+
+#: includes/class-cqseo-settings.php:240
+msgid "Add this to ~/.cursor/mcp.json (or the MCP settings of another AI that uses the same format)."
+msgstr "~/.cursor/mcp.json (または同じ形式を使う別の AI の MCP 設定) に追加してください。"
+
+#: includes/class-cqseo-settings.php:244
+msgid "Add this to claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/, Windows: %APPDATA%\\Claude\\), then restart Claude Desktop. Requires Node.js (it uses the mcp-remote package)."
+msgstr "claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/、Windows: %APPDATA%\\Claude\\) に追加し、Claude Desktop を再起動してください。Node.js が必要です (mcp-remote パッケージを使います)。"
+
+#: includes/class-cqseo-settings.php:248
+msgid "For other AI tools, use these values."
+msgstr "その他の AI ツールでは、次の値を使ってください。"
+
+#: includes/class-cqseo-settings.php:254 includes/class-cqseo-settings.php:271
+msgid "Copy"
+msgstr "コピー"

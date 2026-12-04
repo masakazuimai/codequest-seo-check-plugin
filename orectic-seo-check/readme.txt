@@ -32,6 +32,7 @@ This plugin sends data to the Direbase API (seo.codequest.work, formerly CodeQue
 * **Additional endpoint**: When verifying an API key, the key is sent to the same service (/user/profile) to validate the key and retrieve plan information
 * **Privacy Policy**: https://seo.codequest.work/privacy
 * **Terms of Service**: https://seo.codequest.work/terms
+* **MCP connection (optional)**: The Settings page shows connection settings for the Direbase MCP endpoint (https://codequest-seo-api.misty-night-a30e.workers.dev/mcp). The plugin itself does not connect to this endpoint. Only if you add these settings to your own AI tool does that tool send your API key and the URLs you ask it to check to Direbase.
 
 Without an API key, you can use the free tier (up to 3 checks). Register for a free account to get monthly resets and diagnosis history.
 

@@ -279,3 +279,103 @@ msgstr ""
 #: includes/class-cqseo-settings.php:140
 msgid "ORECTIC SEO CHECK Settings"
 msgstr ""
+
+#: includes/class-cqseo-settings.php:55
+msgid "Copied"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:56
+msgid "Copy failed. Select the text and copy it manually."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:179 includes/class-cqseo-settings.php:226
+msgid "Use from AI (MCP)"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:180
+msgid "Connect Direbase to an AI that supports MCP (Claude Code, Cursor, Claude Desktop, etc.). Then just ask “Check this URL with Direbase” and the AI gets the diagnosis and fix code."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:181
+msgid "Checks from AI use the same monthly quota as this plugin's checks with this API key (Free plan: 3 per month). Getting fix code does not use a check."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:182
+msgid "Do not paste your API key into AI chats or commit it to a repository."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:184
+msgid "Save an API key above to show the connection settings. API keys are available on every plan, including Free."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:185
+msgid "Create a free account"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:189
+msgid "See the Direbase guide for details"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:201
+msgid "Claude Code"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:202
+msgid "Cursor"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:203
+msgid "Claude Desktop"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:204
+msgid "Other"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:216
+msgid "MCP server URL: %s"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:217
+msgid "Transport: Streamable HTTP"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:218
+msgid "Header: X-API-Key: <your API key>"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:222
+msgid "Your API key:"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:224
+msgid "Copy API key"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:233
+msgid "1. Save the key on your computer (Mac terminal). Run this command, then paste the key when asked (use “Copy API key” above). The key is not shown or kept in history."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:235
+msgid "2. Open a new terminal window and register Direbase once:"
+msgstr ""
+
+#: includes/class-cqseo-settings.php:237
+msgid "Restart Claude Code after registering. If you reissue the key, run claude mcp remove direbase first, then repeat."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:240
+msgid "Add this to ~/.cursor/mcp.json (or the MCP settings of another AI that uses the same format)."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:244
+msgid "Add this to claude_desktop_config.json (Mac: ~/Library/Application Support/Claude/, Windows: %APPDATA%\\Claude\\), then restart Claude Desktop. Requires Node.js (it uses the mcp-remote package)."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:248
+msgid "For other AI tools, use these values."
+msgstr ""
+
+#: includes/class-cqseo-settings.php:254 includes/class-cqseo-settings.php:271
+msgid "Copy"
+msgstr ""
